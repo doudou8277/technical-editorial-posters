@@ -1,0 +1,6 @@
+.DS_Store
+*.skill
+.eval-workspace/
+iteration-*/
+*.pyc
+__pycache__/
